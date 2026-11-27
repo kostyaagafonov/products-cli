@@ -1,0 +1,66 @@
+[2026-11-27 20:37:01] [INFO] Запуск приложения products-cli версии 1.0.0
+[2026-11-27 20:37:01] [INFO] Аргументы командной строки: Namespace(input='data/input.json', output='data/result.json', mode='checkout', discount=10.0, tax_rate=0.2, category='Техника', verbose=True)
+[2026-11-27 20:37:01] [INFO] Начинаем загрузку данных.
+[2026-11-27 20:37:01] [INFO] Загружено товаров: 3
+[2026-11-27 20:37:01] [INFO] Выбран режим: checkout
+[2026-11-27 20:37:01] [INFO] Товаров до обработки: 3
+[2026-11-27 20:37:01] [INFO] Товаров после обработки: 2
+[2026-11-27 20:37:01] [INFO] Результат сохранён: data/result.json
+[2026-11-27 20:37:01] [INFO] Работа приложения успешно завершена.
+[2026-11-27 20:38:20] [INFO] Запуск приложения products-cli версии 1.0.0
+[2026-11-27 20:38:20] [INFO] Аргументы командной строки: Namespace(input='data/input.json', output='data/result.json', mode='checkout', discount=10.0, tax_rate=0.2, category='Техника', verbose=True)
+[2026-11-27 20:38:20] [INFO] Начинаем загрузку данных.
+[2026-11-27 20:38:20] [INFO] Загружено товаров: 3
+[2026-11-27 20:38:20] [INFO] Выбран режим: checkout
+[2026-11-27 20:38:20] [INFO] Товаров до обработки: 3
+[2026-11-27 20:38:20] [INFO] Товаров после обработки: 2
+[2026-11-27 20:38:20] [INFO] Результат сохранён: data/result.json
+[2026-11-27 20:38:20] [INFO] Работа приложения успешно завершена.
+[2026-11-27 20:38:41] [INFO] Запуск приложения products-cli версии 1.0.0
+[2026-11-27 20:38:41] [INFO] Аргументы командной строки: Namespace(input='data/input.json', output='data/discount.json', mode='discount', discount=15.0, tax_rate=0.2, category='Техника', verbose=False)
+[2026-11-27 20:38:41] [INFO] Начинаем загрузку данных.
+[2026-11-27 20:38:41] [INFO] Загружено товаров: 3
+[2026-11-27 20:38:41] [INFO] Выбран режим: discount
+[2026-11-27 20:38:41] [INFO] Товаров до обработки: 3
+[2026-11-27 20:38:41] [INFO] Товаров после обработки: 3
+[2026-11-27 20:38:41] [INFO] Результат сохранён: data/discount.json
+[2026-11-27 20:38:41] [INFO] Работа приложения успешно завершена.
+[2026-11-27 20:39:02] [INFO] Запуск приложения products-cli версии 1.0.0
+[2026-11-27 20:39:02] [INFO] Аргументы командной строки: Namespace(input='data/input.json', output='data/filter.json', mode='filter', discount=10.0, tax_rate=0.2, category='Одежда', verbose=False)
+[2026-11-27 20:39:02] [INFO] Начинаем загрузку данных.
+[2026-11-27 20:39:02] [INFO] Загружено товаров: 3
+[2026-11-27 20:39:02] [INFO] Выбран режим: filter
+[2026-11-27 20:39:02] [INFO] Товаров до обработки: 3
+[2026-11-27 20:39:02] [INFO] Товаров после обработки: 1
+[2026-11-27 20:39:02] [INFO] Результат сохранён: data/filter.json
+[2026-11-27 20:39:02] [INFO] Работа приложения успешно завершена.
+[2026-11-27 20:39:44] [INFO] Запуск приложения products-cli версии 1.0.0
+[2026-11-27 20:39:44] [INFO] Аргументы командной строки: Namespace(input='data/nonexistent.json', output='data/result.json', mode='checkout', discount=10.0, tax_rate=0.2, category='Техника', verbose=False)
+[2026-11-27 20:39:44] [INFO] Начинаем загрузку данных.
+[2026-11-27 20:39:44] [ERROR] Ошибка доступа к входному файлу: 
+[2026-11-27 20:43:22] [INFO] Запуск приложения products-cli версии 1.0.0
+[2026-11-27 20:43:22] [INFO] Аргументы командной строки: Namespace(input='data/broken.json', output='data/result.json', mode='checkout', discount=10.0, tax_rate=0.2, category='Техника', verbose=False)
+[2026-11-27 20:43:22] [INFO] Начинаем загрузку данных.
+[2026-11-27 20:43:22] [ERROR] Некорректный JSON: Illegal trailing comma before end of array: line 6 column 6 (char 94)
+[2026-11-27 20:43:35] [INFO] Запуск приложения products-cli версии 1.0.0
+[2026-11-27 20:43:35] [INFO] Аргументы командной строки: Namespace(input='data/broken.json', output='data/result.json', mode='checkout', discount=10.0, tax_rate=0.2, category='Техника', verbose=False)
+[2026-11-27 20:43:35] [INFO] Начинаем загрузку данных.
+[2026-11-27 20:43:35] [ERROR] Некорректный JSON: Illegal trailing comma before end of array: line 6 column 6 (char 94)
+[2026-11-27 21:04:39] [INFO] Запуск приложения products-cli версии 1.0.0
+[2026-11-27 21:04:39] [INFO] Аргументы командной строки: Namespace(input='data/input.json', output='Z:\\forbidden\\result.json', mode='checkout', discount=10.0, tax_rate=0.2, category='Техника', verbose=False)
+[2026-11-27 21:04:39] [INFO] Начинаем загрузку данных.
+[2026-11-27 21:04:39] [INFO] Загружено товаров: 3
+[2026-11-27 21:04:39] [INFO] Выбран режим: checkout
+[2026-11-27 21:04:39] [INFO] Товаров до обработки: 3
+[2026-11-27 21:04:39] [INFO] Товаров после обработки: 2
+[2026-11-27 21:04:39] [INFO] Результат сохранён: Z:\forbidden\result.json
+[2026-11-27 21:04:39] [INFO] Работа приложения успешно завершена.
+[2026-11-27 21:06:21] [INFO] Запуск приложения products-cli версии 1.0.0
+[2026-11-27 21:06:21] [INFO] Аргументы командной строки: Namespace(input='data/input.json', output='Z:\\forbidden\\result.json', mode='checkout', discount=10.0, tax_rate=0.2, category='Техника', verbose=False)
+[2026-11-27 21:06:21] [INFO] Начинаем загрузку данных.
+[2026-11-27 21:06:21] [INFO] Загружено товаров: 3
+[2026-11-27 21:06:21] [INFO] Выбран режим: checkout
+[2026-11-27 21:06:21] [INFO] Товаров до обработки: 3
+[2026-11-27 21:06:21] [INFO] Товаров после обработки: 2
+[2026-11-27 21:06:21] [INFO] Результат сохранён: Z:\forbidden\result.json
+[2026-11-27 21:06:21] [INFO] Работа приложения успешно завершена.
