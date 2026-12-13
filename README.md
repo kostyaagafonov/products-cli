@@ -11,11 +11,14 @@ CLI-приложение для обработки списка товаров.
 - Сохранение результата в JSON.
 - Журналирование событий.
 
+
 ## Запуск
 
 ```bash
 python main.py -i data/input.json -o data/result.json -m checkout
 
+## Тесты 
+python3 -m unittest discover -s tests -v
 
 ## Режимы работы
 
@@ -27,12 +30,27 @@ python main.py -i data/input.json -o data/result.json -m checkout
 
 ## Обработка ошибок
 
+## Команды для вывода
+python3 main.py -i data/no_file.json -o data/test.json -m checkout
+echo $?
+
+python3 main.py -i data/input.json -o / -m checkout
+echo $?
+
+echo "{invalid json}" > data/broken.json
+python3 main.py -i data/broken.json -o data/test.json -m checkout
+echo $?
+
+python3 main.py -i data/input.json -o data/test.json -m checkout
+echo $?
+
+
 Программа использует следующие коды завершения:
 
 - `0` — успешное выполнение.
-- `1` — ошибка чтения входного файла.
-- `2` — ошибка записи результата.
-- `3` — ошибка обработки JSON.
+- `1` — Нет входного файла.
+- `2` — Ошибка сохранения.
+- `3` — Некорректный JSON.
 
 ## Структура проекта
 

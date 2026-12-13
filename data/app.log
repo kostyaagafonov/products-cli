@@ -64,3 +64,62 @@
 [2026-11-27 21:06:21] [INFO] Товаров после обработки: 2
 [2026-11-27 21:06:21] [INFO] Результат сохранён: Z:\forbidden\result.json
 [2026-11-27 21:06:21] [INFO] Работа приложения успешно завершена.
+[2026-12-13 17:09:27] [INFO] Запуск приложения products-cli версии 1.0.0
+[2026-12-13 17:09:27] [INFO] Аргументы командной строки: Namespace(input='data/input.json', output='data/output.json', mode='checkout', discount=10.0, tax_rate=0.2, category='Техника', verbose=True)
+[2026-12-13 17:09:27] [INFO] Начинаем загрузку данных.
+[2026-12-13 17:09:27] [INFO] Загружено товаров: 3
+[2026-12-13 17:09:27] [INFO] Выбран режим: checkout
+[2026-12-13 17:09:27] [INFO] Товаров до обработки: 3
+[2026-12-13 17:09:27] [INFO] Товаров после обработки: 2
+[2026-12-13 17:09:27] [INFO] Результат сохранён: data/output.json
+[2026-12-13 17:09:27] [INFO] Работа приложения успешно завершена.
+[2026-12-13 17:10:44] [INFO] Запуск приложения products-cli версии 1.0.0
+[2026-12-13 17:10:44] [INFO] Аргументы командной строки: Namespace(input='data/no_file.json', output='data/test.json', mode='checkout', discount=10.0, tax_rate=0.2, category='Техника', verbose=False)
+[2026-12-13 17:10:44] [INFO] Начинаем загрузку данных.
+[2026-12-13 17:10:44] [ERROR] Ошибка доступа к входному файлу: 
+[2026-12-13 17:10:55] [INFO] Запуск приложения products-cli версии 1.0.0
+[2026-12-13 17:10:55] [INFO] Аргументы командной строки: Namespace(input='data/broken.json', output='data/test.json', mode='checkout', discount=10.0, tax_rate=0.2, category='Техника', verbose=False)
+[2026-12-13 17:10:55] [INFO] Начинаем загрузку данных.
+[2026-12-13 17:10:55] [ERROR] Некорректный JSON: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+[2026-12-13 17:11:18] [INFO] Запуск приложения products-cli версии 1.0.0
+[2026-12-13 17:11:18] [INFO] Аргументы командной строки: Namespace(input='data/input.json', output='/', mode='checkout', discount=10.0, tax_rate=0.2, category='Техника', verbose=False)
+[2026-12-13 17:11:18] [INFO] Начинаем загрузку данных.
+[2026-12-13 17:11:18] [INFO] Загружено товаров: 3
+[2026-12-13 17:11:18] [INFO] Выбран режим: checkout
+[2026-12-13 17:11:18] [INFO] Товаров до обработки: 3
+[2026-12-13 17:11:18] [INFO] Товаров после обработки: 2
+[2026-12-13 17:11:18] [ERROR] Не удалось записать файл: [Errno 17] File exists: '/'
+[2026-12-13 17:45:47] [INFO] Запуск приложения products-cli версии 1.0.0
+[2026-12-13 17:45:47] [INFO] Аргументы командной строки: Namespace(input='data/input.json', output='data/test.json', mode='checkout', discount=10.0, tax_rate=0.2, category='Техника', verbose=False)
+[2026-12-13 17:45:47] [INFO] Начинаем загрузку данных.
+[2026-12-13 17:45:47] [INFO] Загружено товаров: 3
+[2026-12-13 17:45:47] [INFO] Выбран режим: checkout
+[2026-12-13 17:45:47] [INFO] Товаров до обработки: 3
+[2026-12-13 17:45:47] [INFO] Товаров после обработки: 2
+[2026-12-13 17:45:47] [INFO] Результат сохранён: data/test.json
+[2026-12-13 17:45:47] [INFO] Работа приложения успешно завершена.
+[2026-12-13 17:46:52] [INFO] Запуск приложения products-cli версии 1.0.0
+[2026-12-13 17:46:52] [INFO] Аргументы командной строки: Namespace(input='data/no_file.json', output='data/test.json', mode='checkout', discount=10.0, tax_rate=0.2, category='Техника', verbose=False)
+[2026-12-13 17:46:52] [INFO] Начинаем загрузку данных.
+[2026-12-13 17:46:52] [ERROR] Ошибка доступа к входному файлу: 
+[2026-12-13 17:46:56] [INFO] Запуск приложения products-cli версии 1.0.0
+[2026-12-13 17:46:56] [INFO] Аргументы командной строки: Namespace(input='data/input.json', output='/', mode='checkout', discount=10.0, tax_rate=0.2, category='Техника', verbose=False)
+[2026-12-13 17:46:56] [INFO] Начинаем загрузку данных.
+[2026-12-13 17:46:56] [INFO] Загружено товаров: 3
+[2026-12-13 17:46:56] [INFO] Выбран режим: checkout
+[2026-12-13 17:46:56] [INFO] Товаров до обработки: 3
+[2026-12-13 17:46:56] [INFO] Товаров после обработки: 2
+[2026-12-13 17:46:56] [ERROR] Не удалось записать файл: [Errno 17] File exists: '/'
+[2026-12-13 17:47:00] [INFO] Запуск приложения products-cli версии 1.0.0
+[2026-12-13 17:47:00] [INFO] Аргументы командной строки: Namespace(input='data/broken.json', output='data/test.json', mode='checkout', discount=10.0, tax_rate=0.2, category='Техника', verbose=False)
+[2026-12-13 17:47:00] [INFO] Начинаем загрузку данных.
+[2026-12-13 17:47:00] [ERROR] Некорректный JSON: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+[2026-12-13 17:47:05] [INFO] Запуск приложения products-cli версии 1.0.0
+[2026-12-13 17:47:05] [INFO] Аргументы командной строки: Namespace(input='data/input.json', output='data/test.json', mode='checkout', discount=10.0, tax_rate=0.2, category='Техника', verbose=False)
+[2026-12-13 17:47:05] [INFO] Начинаем загрузку данных.
+[2026-12-13 17:47:05] [INFO] Загружено товаров: 3
+[2026-12-13 17:47:05] [INFO] Выбран режим: checkout
+[2026-12-13 17:47:05] [INFO] Товаров до обработки: 3
+[2026-12-13 17:47:05] [INFO] Товаров после обработки: 2
+[2026-12-13 17:47:05] [INFO] Результат сохранён: data/test.json
+[2026-12-13 17:47:05] [INFO] Работа приложения успешно завершена.

@@ -1,41 +1,6 @@
 """Конвейер последовательной обработки товаров."""
 
-from typing import Callable
-
-
-ProductOperation = Callable[[list[dict]], list[dict]]
-
-
-def create_discount_applier(percent: float) -> ProductOperation:
-    """Создаёт функцию для применения скидки к товарам."""
-    def apply_discount(items: list[dict]) -> list[dict]:
-        for item in items:
-            item["price"] = item["price"] * (1 - percent / 100)
-        return items
-
-    return apply_discount
-
-
-def create_category_filter(category: str) -> ProductOperation:
-    """Создаёт функцию фильтрации товаров по категории."""
-    def filter_category(items: list[dict]) -> list[dict]:
-        result = []
-        for item in items:
-            if item["category"] == category:
-                result.append(item)
-        return result
-
-    return filter_category
-
-
-def create_tax_calculator(rate: float) -> ProductOperation:
-    """Создаёт функцию добавления налога к товарам."""
-    def calculate_tax(items: list[dict]) -> list[dict]:
-        for item in items:
-            item["price"] = item["price"] * (1 + rate)
-        return items
-
-    return calculate_tax
+from ..factories.transformers import ProductOperation
 
 
 class CheckoutPipeline:
@@ -51,8 +16,6 @@ class CheckoutPipeline:
 
         for operation in self._operations:
             current = operation(current)
-            print("\nОперация:", operation.__name__)
-            print("Результат:", current)
 
         return current
 
