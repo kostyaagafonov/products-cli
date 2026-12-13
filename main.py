@@ -119,7 +119,8 @@ def setup_logging(verbose: bool = False) -> None:
                 log_path,
                 mode="a",
                 encoding="utf-8"
-            )
+            ),
+            logging.StreamHandler()
         ],
         force=True
     )
@@ -217,6 +218,6 @@ def main() -> int:
     logging.info("Работа приложения успешно завершена.")
     return 0
 
-
+import cProfile
 if __name__ == "__main__":
-    sys.exit(main())
+    cProfile.run('main()')

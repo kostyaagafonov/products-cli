@@ -1,8 +1,9 @@
 
 """Декораторы для логирования, подсчёта и повторения вызовов функций."""
-
+import logging
 from functools import wraps
 from typing import Any, Callable
+
 
 
 def log_calls(func: Callable[..., Any]) -> Callable[..., Any]:
@@ -10,12 +11,12 @@ def log_calls(func: Callable[..., Any]) -> Callable[..., Any]:
 
     @wraps(func)
     def wrapper(*args: Any, **kwargs: Any) -> Any:
-        print(f"Вызов функции: {func.__name__}")
-        print(f"Аргументы: args={args}, kwargs={kwargs}")
+        logging.debug("Вызов функции: %s", func.__name__)
+        logging.debug("Аргументы: args=%s, kwargs=%s", args, kwargs)
 
         result = func(*args, **kwargs)
 
-        print(f"Результат: {result}")
+        logging.debug("Результат: %s", result)
 
         return result
 
