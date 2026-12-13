@@ -23,3 +23,8 @@ data/broken.json
 # Файлы покрытия тестами
 .coverage
 htmlcov/
+# Логи и результаты профилирования
+data/app.log
+data/*_output.json
+data/test*.json
+*.prof
